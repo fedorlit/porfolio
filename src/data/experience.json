@@ -1,0 +1,23 @@
+[
+  {
+    "date": "2023/2024 - 2024/2025",
+    "title": "Ciclo Formativo",
+    "company": "Desarrollo de Aplicaciones Multiplataforma (DAM)",
+    "description": "Formación (Grado Superior) en Desarrollo de Aplicaciones Multiplataforma, con aprendizaje de programación, bases de datos, desarrollo móvil y metodologías de desarrollo de software.",
+    "current": false
+  },
+  {
+    "date": "Marzo 2025",
+    "title": "Desarrollador en prácticas",
+    "company": "HechicerIA",
+    "description": "Prácticas en una empresa de Alicante especializada en Inteligencia Artificial. Colaboré en el mantenimiento y actualización de la web corporativa, y apoyé al equipo en el desarrollo de nuevas aplicaciones.",
+    "current": false
+  },
+  {
+    "date": "2025/2026",
+    "title": "Curso de especialización",
+    "company": "Ciberseguridad",
+    "description": "Formación especializada en ciberseguridad, ampliando conocimientos sobre protección de sistemas, análisis de riesgos y buenas prácticas de seguridad.",
+    "current": true
+  }
+]

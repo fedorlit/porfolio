@@ -1,0 +1,17 @@
+---
+const { className } = Astro.props
+---
+
+<div class="mb-8">
+  <h2
+    class={`relative flex items-center text-3xl font-bold tracking-tight gap-x-3 pl-4 text-black/80 dark:text-white before:absolute before:left-0 before:top-1 before:h-8 before:w-1 before:rounded-full before:bg-gradient-to-b before:from-teal-400 before:to-cyan-600 ${className ?? ""}`}
+  >
+    <slot />
+  </h2>
+  <!-- Gradient accent underline -->
+  <div
+    class="mt-3 h-px w-20 bg-gradient-to-r from-teal-400/70 to-transparent"
+    aria-hidden="true"
+  >
+  </div>
+</div>

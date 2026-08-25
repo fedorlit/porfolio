@@ -1,0 +1,59 @@
+---
+import Layout from "@/layouts/Layout.astro"
+
+import AboutMe from "@/components/AboutMe.astro"
+import ArrowRight from "@/components/icons/ArrowRight.astro"
+import Briefcase from "@/components/icons/Briefcase.astro"
+import CodeDots from "@/components/icons/CodeDots.astro"
+import Experience from "@/components/Experience.astro"
+import UserHeart from "@/components/icons/UserHeart.astro"
+import Projects from "@/components/Projects.astro"
+import SectionContainer from "@/components/SectionContainer.astro"
+import Hero from "@/components/Hero.astro"
+import TitleSection from "@/components/TitleSection.astro"
+---
+
+<Layout
+  title="Porfolio de Fedor Litvinov - Desarrollador y Programador Android"
+  description="Contrata a Fedor para crear tu aplicación. Desarrollador de aplicaciones móvil."
+>
+  <main class="px-4">
+    <SectionContainer class="py-16 md:py-36">
+      <Hero>
+    </Hero>
+      <a
+        href="#experiencia"
+        aria-label="Ver más contenido: ir a experiencia laboral"
+        class="mx-auto mt-14 flex w-fit animate-bounce flex-col items-center text-teal-700 transition hover:text-cyan-600 dark:text-teal-300 dark:hover:text-cyan-300"
+      >
+        <span class="sr-only">Ver más contenido</span>
+        <ArrowRight class="size-6 rotate-90" />
+      </a>
+    </SectionContainer>
+    <div class="space-y-24">
+    <SectionContainer id="experiencia">
+      <TitleSection>
+        <Briefcase class="size-8" />
+        Trayectoria y experiencia
+      </TitleSection>
+      <Experience />
+    </SectionContainer>
+
+    <SectionContainer id="proyectos">
+      <TitleSection>
+        <CodeDots class="size-7" />
+        Proyectos
+      </TitleSection>
+      <Projects />
+    </SectionContainer>
+
+    <SectionContainer id="sobre-mi">
+      <TitleSection>
+        <UserHeart class="size-8" />
+        Sobre mí
+      </TitleSection>
+      <AboutMe />
+    </SectionContainer>
+  </div>
+  </main>
+</Layout>
