@@ -27,7 +27,7 @@ const jsonLd = {
   name: "Fedor Litvinov",
   url: siteUrl,
   sameAs: [
-    "https://www.linkedin.com/in/fedor-lit-210a66426/",
+    "https://www.linkedin.com/in/fedorlit/",
     "https://github.com/fedorlit",
   ],
   jobTitle: "Desarrollador Android",
@@ -72,6 +72,10 @@ const jsonLd = {
     <title>{title}</title>
     <meta name="darkreader-lock" />
     <ViewTransitions />
+    <script is:inline>
+      document.documentElement.classList.add("dark")
+      document.documentElement.style.colorScheme = "dark"
+    </script>
   </head>
 
   <body class="relative text-black dark:text-white">
@@ -92,10 +96,12 @@ const jsonLd = {
     <Footer />
     <style is:global>
       :root {
-        color-scheme: light dark;
+        color-scheme: dark;
       }
 
       html {
+        background-color: #020817;
+        color-scheme: dark;
         font-family: "Onest Variable", system-ui, sans-serif;
         font-size: 108%;
         scroll-behavior: smooth;

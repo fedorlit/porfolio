@@ -8,7 +8,7 @@
   },
   {
     "title": "Chatbot con Gemini",
-    "description": "App de chat para Android que utiliza Google Gemini para ofrecer respuestas multimodal (texto + imágenes) usando el modelo 2.5 flash lite",
+    "description": "Aplicación de chat para Android que integra Google Gemini mediante su API oficial para ofrecer respuestas multimodales (texto e imágenes).",
     "github":"https://github.com/fedorlit/Gemini-Chatbot-App",
     "image": "/projects/ChatBotApp.jpg",
     "tags": ["KOTLIN", "GEMINI", "JETPACK COMPOSE"]
