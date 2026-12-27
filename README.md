@@ -1,6 +1,6 @@
-<h1 align="center">Portfolio personal (versión anterior)</h1>
+<h1 align="center">Práctica: portfolio con Astro</h1>
 
-<p align="center">Primera versión de mi web como desarrollador Android, hecha con Astro.</p>
+<p align="center">Proyecto de práctica para aprender Astro, TypeScript y Tailwind CSS. No es mi web actual.</p>
 
 <p align="center">
   <img alt="Astro" src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white">
@@ -9,7 +9,7 @@
   <img alt="Netlify" src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white">
 </p>
 
-<p align="center"><a href="https://fedorlit.netlify.app"><b>Ver esta versión</b></a> · <a href="https://fedorlitvinov.com"><b>Ir a mi portfolio actual</b></a></p>
+<p align="center"><a href="https://fedorlit.netlify.app"><b>Ver la práctica</b></a> · <a href="https://fedorlitvinov.com"><b>Ir a mi web actual</b></a></p>
 
 <img src="https://github.com/user-attachments/assets/d7b5c13b-c6a2-4df6-8ca0-bfaf8e0382ad" alt="Página de inicio del portfolio">
 
