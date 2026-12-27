@@ -1,9 +1,49 @@
-## 🌐 Portfolio Personal
+<h1 align="center">Portfolio personal</h1>
 
-Portfolio personal desarrollado con **Astro**, **TypeScript** y **Tailwind CSS**.
+<p align="center">Mi web como desarrollador Android: trayectoria, proyectos y contacto.</p>
 
-Es una web **responsive** creada para presentar mi perfil como **desarrollador Android**, mostrando mi trayectoria, proyectos, tecnologías, redes sociales y formas de contacto.
+<p align="center">
+  <img alt="Astro" src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
+  <img alt="Netlify" src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white">
+</p>
 
-**Web:** [fedorlit.netlify.app](https://fedorlit.netlify.app/)
+<p align="center"><a href="https://fedorlitvinov.com"><b>Ver la web → fedorlitvinov.com</b></a></p>
 
-<img width="1917" height="989" alt="image" src="https://github.com/user-attachments/assets/d7b5c13b-c6a2-4df6-8ca0-bfaf8e0382ad" />
+<img src="https://github.com/user-attachments/assets/d7b5c13b-c6a2-4df6-8ca0-bfaf8e0382ad" alt="Página de inicio del portfolio">
+
+## Características
+
+- Diseño adaptable a móvil, tableta y escritorio.
+- Tema claro, oscuro o del sistema.
+- Proyectos y experiencia en archivos JSON, fáciles de actualizar.
+
+## Estructura
+
+```
+src/pages/       página principal
+src/components/  secciones, iconos y elementos reutilizables
+src/data/        projects.json y experience.json
+src/layouts/     plantilla base
+public/          imágenes
+```
+
+## Desarrollo
+
+```bash
+git clone https://github.com/fedorlit/porfolio.git
+cd porfolio
+pnpm install
+pnpm dev
+```
+
+| Comando | Acción |
+| --- | --- |
+| `pnpm dev` | Servidor local en `localhost:4321` |
+| `pnpm build` | Comprueba los tipos y genera la web en `dist/` |
+| `pnpm preview` | Previsualiza la versión generada |
+
+## Autor
+
+**Fedor Litvinov** · [GitHub](https://github.com/fedorlit) · [Portfolio](https://fedorlitvinov.com)
